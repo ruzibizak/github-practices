@@ -1,15 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fanny's Profile</title>
+  <style>
+    :root {
+      --ink: #1b1b1b;
+      --paper: #fdf9f0;
+      --line: #1b1b1b;
+      --accent: #e8622c;
+      --muted: #6b665c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 48px 20px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 620px;
+    }
+
+    .tag {
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 6vw, 44px);
+      margin: 0 0 4px;
+      line-height: 1.1;
+    }
+
+    .role {
+      font-family: "Courier New", monospace;
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 32px;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 24px;
+    }
+
+    p {
+      font-size: 17px;
+      margin: 0 0 18px;
+    }
+
+    .stat-line {
+      display: flex;
+      gap: 24px;
+      margin: 32px 0;
+      padding: 18px 0;
+      border-top: 1px solid #d8d2c4;
+      border-bottom: 1px solid #d8d2c4;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+    }
+
+    .stat-line div {
+      flex: 1;
+    }
+
+    .stat-line span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+
+    .warning {
+      background: #1b1b1b;
+      color: var(--paper);
+      padding: 16px 20px;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+      margin: 28px 0;
+    }
+
+    .warning::before {
+      content: "⚠ notice — ";
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    footer::before {
+      content: "— ";
+    }
+
+    @media (max-width: 480px) {
+      .stat-line {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
 </head>
 <body>
+  <main>
+    <p class="tag">Git practice exercise</p>
+    <h1>Welcome to Fanny's Profile</h1>
+    <p class="role">Fanny Iribagiza · Student · Rwanda Coding Academy</p>
 
-    <h1>Welcome to My Profile</h1>
+    <p>My name is Fanny Iribagiza, a student at Rwanda Coding Academy, passionate about making money.</p>
 
-    <p>This page is part of a GitHub practice exercise.</p>
+    <div class="stat-line">
+      <div><span>Enjoys</span>Sleeping, eating</div>
+      <div><span>Peak hours</span>Not the afternoon</div>
+    </div>
 
+    <div class="warning">My head does not cooperate in the afternoon.</div>
+
+    <footer>Fanny Iribagiza</footer>
+  </main>
 </body>
 </html>
